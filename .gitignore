@@ -1,0 +1,25 @@
+# Prevent accidentally committing copyrighted audio/video files
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local test output
+out/
+tmp/
+.DS_Store
+Thumbs.db

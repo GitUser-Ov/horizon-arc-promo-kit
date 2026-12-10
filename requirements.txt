@@ -1,0 +1,5 @@
+numpy>=1.24.0
+# 可选：用于 scripts/audit_arc.py 生成首帧/视频弧线核验拼图与叠加铁证图
+pillow>=10.0.0
+# 可选：仅在使用 scripts/analyze_beats.py --plot 导出波形鼓点图时需要
+# matplotlib>=3.7.0
